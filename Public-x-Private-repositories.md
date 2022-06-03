@@ -1,4 +1,4 @@
-Welcome to the assignment01---PROG8560 wiki!
+Public x Private repositories
 
 This article, it is explained the differences between public and private repositories and which one you should use for your CAPSTONE Project. 
 Public repository options are often used to share open-source software.
